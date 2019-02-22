@@ -4,7 +4,7 @@ email:
 description: > # this means to ignore newlines until "baseurl:"
   Hello !
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "http://florianvazelle.github.io" # the base hostname & protocol for your site
+url: "https://florianvazelle.github.io" # the base hostname & protocol for your site
 github_username: florianvazelle
 
 # Build settings
