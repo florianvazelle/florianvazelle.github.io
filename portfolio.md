@@ -4,7 +4,7 @@ title: Portfolio
 permalink: /portfolio/
 ---
 
-## Pacmam.io
+## Pacman.io
 
 ![tag]({{ site.baseurl }}/resources/price-tag.svg) School Project
 
