@@ -7,8 +7,9 @@ permalink: /about/
  **Web Developer Internship**, Gardner Denver France, April 2018 - June 2018
 
  * Frontend and backend development as solo developer.
- * Add functionality to an existing site, warranty management and creation of a new training management site.
- * Development in HTML, CSS, JavaScript, PHP with WAMP and CodeIgniter framework.
+ * Added features to an existing site (a warranty management site).
+ * Created a training management site.
+ * Development in HTML, CSS, JavaScript, PHP with WAMP, CodeIgniter framework and Bootstrap.
 
 ## Skills
 
@@ -17,7 +18,7 @@ permalink: /about/
  Python, Lua,
  Java, C#,
  XML, XSL,
- Android,
+ Android, Processing
  HTML, CSS, LESS, JavaScript, PHP,
  Racket,
  MIPS, Shell
@@ -31,7 +32,7 @@ permalink: /about/
  **Game Engines**  
  Phaser, Love2D, SFML, Unity
 
- **Servers**  
+ **Web server & Runtime system**  
  Apache, Node.js
 
  **Version Control**  
