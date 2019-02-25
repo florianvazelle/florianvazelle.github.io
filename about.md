@@ -40,6 +40,8 @@ permalink: /about/
 
 ## Education
 
-**IT University Diploma of Technology**, Paris Est Creteil University  
+**Bachelor of Computer Science**, Paris 8 University
 
-**Baccalaureate Scientific**, Maurice Eliot High School
+**Technology University Degree in Computer Science**, Paris Est Creteil University
+
+**Scientific High School Diploma**, Maurice Eliot High School
