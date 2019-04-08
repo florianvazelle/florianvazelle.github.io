@@ -4,6 +4,17 @@ title: Portfolio
 permalink: /portfolio/
 ---
 
+## My contribution to Phaser
+
+![tag]({{ site.baseurl }}/resources/price-tag.svg) School Project
+
+![info]({{ site.baseurl }}/resources/info.svg) Phaser is a open source 2D game framework for making HTML5 games
+
+- [Fixed a bug](https://github.com/photonstorm/phaser/pull/4336) - Fix getCenter methods returning wrong value for scaled layers
+- [Adding feature](https://github.com/photonstorm/phaser/pull/4384) - Creation of functions that returns the points of intersection between two geometrical figures (between Circle, Rectangle, Line and Triangle)
+
+---
+
 ## Pacman.io
 
 ![tag]({{ site.baseurl }}/resources/price-tag.svg) School Project
