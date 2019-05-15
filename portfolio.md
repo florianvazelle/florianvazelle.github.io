@@ -4,6 +4,18 @@ title: Portfolio
 permalink: /portfolio/
 ---
 
+## Lost In Space
+
+![tag]({{ site.baseurl }}/resources/price-tag.svg) School Project
+
+![info]({{ site.baseurl }}/resources/info.svg) A galactic exploration game made in C with OpenGL
+
+![setting]({{ site.baseurl }}/resources/settings.svg) GL4Dummies
+
+![git]({{ site.baseurl }}/resources/git.svg) [View on Github](https://github.com/florianvazelle/lost-in-space)
+
+---
+
 ## My contribution to Phaser
 
 ![tag]({{ site.baseurl }}/resources/price-tag.svg) School Project
