@@ -4,6 +4,20 @@ title: Portfolio
 permalink: /portfolio/
 ---
 
+## d1m3n510n
+
+![tag]({{ site.baseurl }}/resources/price-tag.svg) Personal Project
+
+![info]({{ site.baseurl }}/resources/info.svg) A tiny game developed in TypeScript for 72LezGameJam#1
+
+![setting]({{ site.baseurl }}/resources/settings.svg) Phaser
+
+![play]({{ site.baseurl }}/resources/console.svg) [Play on itch.io](https://florianvazelle.itch.io/d1m3n510n)
+
+![git]({{ site.baseurl }}/resources/git.svg) [View on Github](https://github.com/florianvazelle/d1m3n510n)
+
+---
+
 ## Lost In Space
 
 ![tag]({{ site.baseurl }}/resources/price-tag.svg) School Project
@@ -24,6 +38,8 @@ permalink: /portfolio/
 
 - [Fixed a bug](https://github.com/photonstorm/phaser/pull/4336) - Fix getCenter methods returning wrong value for scaled layers
 - [Adding feature](https://github.com/photonstorm/phaser/pull/4384) - Creation of functions that returns the points of intersection between two geometrical figures (between Circle, Rectangle, Line and Triangle)
+
+![play]({{ site.baseurl }}/resources/console.svg) [Play with my examples]({{ site.baseurl }}/examples_phaser)
 
 ---
 
