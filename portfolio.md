@@ -1,94 +1,102 @@
 ---
-layout: page
+layout: portfolio
 title: Portfolio
 permalink: /portfolio/
 ---
 
+## B.L.U.C.
+
+![tag]({{ site.baseurl }}/assets/svg/price-tag.svg) Projet Personnel
+
+![info]({{ site.baseurl }}/assets/svg/info.svg) Un jeu développé en 3 jours pour Jamingtons 7 avec comme thème l'équilibre
+
+![setting]({{ site.baseurl }}/assets/svg/settings.svg) Unity, 3dsMax
+
+![play]({{ site.baseurl }}/assets/svg/console.svg) [Jouer sur itch.io](https://florianvazelle.itch.io/bluc)
+
+---
+
 ## d1m3n510n
 
-![tag]({{ site.baseurl }}/resources/price-tag.svg) Personal Project
+![tag]({{ site.baseurl }}/assets/svg/price-tag.svg) Projet Personnel
 
-![info]({{ site.baseurl }}/resources/info.svg) A tiny game developed in TypeScript for 72LezGameJam#1
+![info]({{ site.baseurl }}/assets/svg/info.svg) Un petit jeu développé en TypeScript pour 72LezGameJam#1
 
-![setting]({{ site.baseurl }}/resources/settings.svg) Phaser
+![setting]({{ site.baseurl }}/assets/svg/settings.svg) Phaser
 
-![play]({{ site.baseurl }}/resources/console.svg) [Play on itch.io](https://florianvazelle.itch.io/d1m3n510n)
+![play]({{ site.baseurl }}/assets/svg/console.svg) [Jouer sur itch.io](https://florianvazelle.itch.io/d1m3n510n)
 
-![git]({{ site.baseurl }}/resources/git.svg) [View on Github](https://github.com/florianvazelle/d1m3n510n)
+![git]({{ site.baseurl }}/assets/svg/git.svg) [Voir sur Github](https://github.com/florianvazelle/d1m3n510n)
 
 ---
 
 ## Lost In Space
 
-![tag]({{ site.baseurl }}/resources/price-tag.svg) School Project
+![tag]({{ site.baseurl }}/assets/svg/price-tag.svg) Projet Scolaire
 
-![info]({{ site.baseurl }}/resources/info.svg) A galactic exploration game made in C with OpenGL
+![info]({{ site.baseurl }}/assets/svg/info.svg) Un jeu d'exploration galactique réalisé en C avec OpenGL
 
-![setting]({{ site.baseurl }}/resources/settings.svg) GL4Dummies
+![setting]({{ site.baseurl }}/assets/svg/settings.svg) GL4Dummies
 
-![git]({{ site.baseurl }}/resources/git.svg) [View on Github](https://github.com/florianvazelle/lost-in-space)
+![git]({{ site.baseurl }}/assets/svg/git.svg) [Voir sur Github](https://github.com/florianvazelle/lost-in-space)
 
 ---
 
-## My contribution to Phaser
+## Ma contribution à Phaser
 
-![tag]({{ site.baseurl }}/resources/price-tag.svg) School Project
+![tag]({{ site.baseurl }}/assets/svg/price-tag.svg) Projet Scolaire
 
-![info]({{ site.baseurl }}/resources/info.svg) Phaser is a open source 2D game framework for making HTML5 games
+![info]({{ site.baseurl }}/assets/svg/info.svg) Phaser est un framework open source pour créer des jeux web en 2D
 
-- [Fixed a bug](https://github.com/photonstorm/phaser/pull/4336) - Fix getCenter methods returning wrong value for scaled layers
-- [Adding feature](https://github.com/photonstorm/phaser/pull/4384) - Creation of functions that returns the points of intersection between two geometrical figures (between Circle, Rectangle, Line and Triangle)
+- [Correction d'un bug](https://github.com/photonstorm/phaser/pull/4336) - Correction des méthodes getCenter renvoyant une valeur incorrecte pour les layers mis à l'échelle
+- [Ajout de fonctionnalités](https://github.com/photonstorm/phaser/pull/4384) - Création de fonctions renvoyant les points d'intersection entre deux figures géométriques (entre Cercle, Rectangle, Ligne et Triangle)
 
-![play]({{ site.baseurl }}/resources/console.svg) [Play with my examples]({{ site.baseurl }}/examples_phaser)
+![play]({{ site.baseurl }}/assets/svg/console.svg) [Jouer avec mes exemples]({{ site.baseurl }}/examples_phaser)
 
 ---
 
 ## Pacman.io
 
-![tag]({{ site.baseurl }}/resources/price-tag.svg) School Project
+![tag]({{ site.baseurl }}/assets/svg/price-tag.svg) Projet Scolaire
 
-![info]({{ site.baseurl }}/resources/info.svg) A multiplayer Pacman in Agar.io style
+![info]({{ site.baseurl }}/assets/svg/info.svg) Un Pacman en multijoueur dans le style d'Agar.io
 
-![setting]({{ site.baseurl }}/resources/settings.svg) Phaser, Socket.io, Node.js, Koa
+![setting]({{ site.baseurl }}/assets/svg/settings.svg) Phaser, Socket.io, Node.js, Koa
 
-![git]({{ site.baseurl }}/resources/git.svg) [View on Github](https://github.com/florianvazelle/pacman.io)
+![git]({{ site.baseurl }}/assets/svg/git.svg) [Voir sur Github](https://github.com/florianvazelle/pacman.io)
 
 ---
 
 ## Simple Minecraft
 
-![tag]({{ site.baseurl }}/resources/price-tag.svg) Personal Project
+![tag]({{ site.baseurl }}/assets/svg/price-tag.svg) Projet Personnel
 
-![info]({{ site.baseurl }}/resources/info.svg) A simplified version of Minecraft to discover the Unity engine  
+![info]({{ site.baseurl }}/assets/svg/info.svg) Une version simplifiée de Minecraft pour découvrir le moteur de jeu Unity  
 
-- Realtime procedurally generated worlds
-- Using perlin noise to generate Minecraft-like terrain
-- Breakable and placeable blocks
+- Mondes en voxel générés procéduralement en temps réel
+- Utilisation du bruit de Perlin pour générer un terrain similaire à Minecraft
+- Blocs cassables et plaçables
 
-![setting]({{ site.baseurl }}/resources/settings.svg) Unity
+![setting]({{ site.baseurl }}/assets/svg/settings.svg) Unity
 
-![git]({{ site.baseurl }}/resources/git.svg) [View on Github](https://github.com/florianvazelle/Simple-Minecraft)
+![git]({{ site.baseurl }}/assets/svg/git.svg) [Voir sur Github](https://github.com/florianvazelle/Simple-Minecraft)
 
 ---
 
 ## FindTheExit
 
-![tag]({{ site.baseurl }}/resources/price-tag.svg) Personal Project
+![tag]({{ site.baseurl }}/assets/svg/price-tag.svg) Projet Personnel
 
-![info]({{ site.baseurl }}/resources/info.svg) A RPG adventure game in Lua
+![info]({{ site.baseurl }}/assets/svg/info.svg) Un jeu d'aventure RPG en Lua
 
-![setting]({{ site.baseurl }}/resources/settings.svg) Love2d
-
-![git]({{ site.baseurl }}/resources/git.svg) ~~View on Github~~
+![setting]({{ site.baseurl }}/assets/svg/settings.svg) Love2d
 
 ---
 
 ## Coldsquare Fontainebleau
 
-![tag]({{ site.baseurl }}/resources/price-tag.svg) School Project
+![tag]({{ site.baseurl }}/assets/svg/price-tag.svg) Projet Scolaire
 
-![info]({{ site.baseurl }}/resources/info.svg) A top down shooter in Java
+![info]({{ site.baseurl }}/assets/svg/info.svg) Un top down shooter en Java
 
-- Using the java swing library (Why did we do that? The challenge surely)
-
-![git]({{ site.baseurl }}/resources/git.svg) [View on Github](https://github.com/florianvazelle/Coldsquare)
+![git]({{ site.baseurl }}/assets/svg/git.svg) [Voir sur Github](https://github.com/florianvazelle/Coldsquare)

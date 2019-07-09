@@ -1,19 +1,26 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
   {% include head.html %}
-
   <body>
+      {% include header.html %}
 
-    {% include header.html %}
+      <section id="bio">
+        <div class="user-details">
+          <h2>Bienvenue sur mon site web personnel <img width="32px" height="32px" src="/assets/favicon.png"></h2>
+          <p>Je me présente, je m'appelle Florian Vazelle et je suis étudiant en informatique, en quatrième année à l'École Supérieure de Génie Informatique.</p>
+          <p>Ici, vous en apprendrez plus sur mon expérience, mes études et vous pourrez découvrir certaines de mes réalisations académiques et personnelles.</p>
+          <p>Passez une bonne journée.</p>
+        </div>
+      </section>
 
-    <div class="page-content">
-      <div class="wrapper">
-        {{ content }}
-      </div>
-    </div>
+      <section id="about">
+        {% include about.html %}
+      </section>
 
-    {% include footer.html %}
+      <section id="portfolio">
+        {% include portfolio.html %}
+      </section>
 
+      {% include footer.html %}
   </body>
 </html>

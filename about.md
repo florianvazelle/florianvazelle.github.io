@@ -1,26 +1,37 @@
 ---
-layout: page
+layout: about
 title: About
 permalink: /about/
 ---
-## Experiences
+## Expériences Professionnelles
 
-**Web Developer Internship**, Gardner Denver France, April 2019 - June 2019 (10 weeks)
+### **Stage Développeur Web** chez Gardner Denver France  
+* Missions:
+  * Développement backend et frontend.
+  * Analyse des besoins et réalisations de diagrammes UML
+  * Administrations de bases de données.
+  * Rédaction de documentation développeur et utilisateur.
 
-* Frontend and backend development as solo developer.
-* Created a website, participative, help with fault diagnosis for industrial compressors
-* Development in JavaScript with Next.js, Redux, Node.js, Express and Bulma.
+* *Avril 2019 - Juin 2019 (10 semaines)*  
+  * **Réalisation d'un site d'aide au diagnostic de pannes pour compresseurs industriels**
+      * **Next.js** - Framework minimaliste pour les applications React rendues par le serveur.
+      * **Redux** - Gestion d'état.
+      * **Express.js** - Gestion du rendu côté serveur.
+      * **Bulma** - Framework CSS moderne et réactif.
+      * **Eslint** - Utilitaire pour le développement en JavaScript.
 
- **Web Developer Internship**, Gardner Denver France, April 2018 - June 2018 (3 months)
+* *Avril 2018 - Juin 2018 (3 mois)*  
+  * **Consolidation de l'intranet de gestion des garanties**
+      * Développement dans les langages web **HTML**, **CSS**, **JavaScript** et **PHP**.
+      * Utilisation de **Apache** avec WAMP.
+      * Gestion de bases de données MySQL.
 
- * Frontend and backend development as solo developer.
- * Added features to an existing site (a warranty management site).
- * Created a training management site.
- * Development in HTML, CSS, JavaScript, PHP with WAMP, CodeIgniter framework and Bootstrap.
+  * **Réalisation d'un site intranet de gestion de formation**
+      * **CodeIgniter** - Framework PHP suivant le motif de conception MVC.
 
-## Skills
+## Compétences
 
- **Languages**  
+ **Langages**  
  C, C++,
  Python, Lua,
  Java, C#,
@@ -30,26 +41,42 @@ permalink: /about/
  Racket,
  MIPS, Shell
 
- **Databases**  
+ **Bases de données**  
  MySQL, PostgreSQL, Oracle
 
- **Web Frameworks**  
+ **Frameworks web**  
  CodeIgniter, Phalcon, Angular,
  KOA, Express, React.js, Next.js
 
- **Game Engines**  
+ **Moteurs de jeux**  
  Phaser, Love2D, SFML, Unity
 
- **Web server & Runtime system**  
+ **Serveur web & Runtime système**  
  Apache, Node.js
 
- **Version Control**  
+ **Gestion de versions**  
  Git
 
-## Education
+## Diplômes et Formations
 
-**Bachelor of Computer Science**, Paris 8 University
+2019 - 2021  
+* **Mastère Ingénierie de la 3D et des Jeux Vidéo**
+* École Supérieure de Génie Informatique
 
-**Technology University Degree in Computer Science**, Paris Est Creteil University
+2018 - 2019  
+* **Licence 3 Informatique**
+* Université Paris 8
+    * Développement de logiciels libres
+    * Langages : interprétation et compilation
+    * Développment graphique (OpenGL et GLSL)
+    * Intelligences Artificielles
 
-**Scientific High School Diploma**, Maurice Eliot High School
+2016 - 2018  
+* **Diplôme Universitaire de Technologie en Informatique**
+* *Mention Assez Bien*
+* Université Paris Est Créteil
+
+2016  
+* **Baccalauréat Scientifique**
+* *Option mathématiques*
+* Lycée Maurice Eliot
