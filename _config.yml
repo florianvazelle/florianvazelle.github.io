@@ -1,14 +1,14 @@
 # Site settings
 title: Florian Vazelle
-email:
-description: > # this means to ignore newlines until "baseurl:"
-  Hello !
-baseurl: "" # the subpath of your site, e.g. /blog/
-url: "https://florianvazelle.github.io" # the base hostname & protocol for your site
+description: Hello World !
+baseurl: ""
+url: "https://florianvazelle.github.io"
+
+# User settings
+username: Florian Vazelle
+user_title: Étudiant en 4ème année à l'ESGI
+user_subtitle: Ingénierie de la 3D et des Jeux Vidéo
+email: florian.vazelle@vivaldi.net
 github_username: florianvazelle
 
-# Build settings
-markdown: redcarpet
-
-redcarpet:
-  extensions: ["tables", "autolink", "strikethrough", "space_after_headers", "fenced_code_blocks"]
+exclude: ['package.json', 'src' , 'node_modules']
