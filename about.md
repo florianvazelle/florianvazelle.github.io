@@ -5,6 +5,9 @@ permalink: /about/
 ---
 ## Expériences Professionnelles
 
+### **Alternance Développeur Full-Stack** chez Hrafanglab
+* *Septembre 2019 - Aout 2021 (en cours)*
+
 ### **Stage Développeur Web** chez Gardner Denver France  
 * Missions:
   * Développement backend et frontend.
@@ -46,13 +49,14 @@ permalink: /about/
 
  **Frameworks web**  
  CodeIgniter, Phalcon, Angular,
- KOA, Express, React.js, Next.js
+ KOA, Express, React, Next,
+ Vue, Django
 
  **Moteurs de jeux**  
- Phaser, Love2D, SFML, Unity
+ Godot, Phaser, Love2D, SFML, Unity
 
  **Serveur web & Runtime système**  
- Apache, Node.js
+ Apache, Node
 
  **Gestion de versions**  
  Git
@@ -62,9 +66,11 @@ permalink: /about/
 2019 - 2021  
 * **Mastère Ingénierie de la 3D et des Jeux Vidéo**
 * École Supérieure de Génie Informatique
+    * Réalité virtuelle et augmentée
 
 2018 - 2019  
 * **Licence 3 Informatique**
+* *Mention Bien*
 * Université Paris 8
     * Développement de logiciels libres
     * Langages : interprétation et compilation
