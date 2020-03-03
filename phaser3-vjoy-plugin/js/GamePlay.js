@@ -18,7 +18,8 @@ var gamePlayState = new Phaser.Class({
     },
 
     create: function() {
-        sprite = this.add.sprite(300, 300, 'player');
+        sprite = this.physics.add.sprite(300, 300, 'player')
+            .setVelocity(0);
         this.joystick = this.add.joystick({
             sprites: {
                 base: 'vjoy_base',
@@ -32,21 +33,19 @@ var gamePlayState = new Phaser.Class({
 
         this.input.on('pointerdown', this.joystick.create, this.joystick);
         this.input.on('pointerup', this.joystick.remove, this.joystick);
+
+        var gui = new dat.GUI();
+        gui.add(this.joystick.settings, 'singleDirection');
+        gui.add(this.joystick.settings, 'maxDistanceInPixels');
+        gui.add(this.joystick.settings, 'device', { Computer: 0, Mobile: 1 });
     },
 
     update: function() {
         var cursors = this.joystick.getCursors();
 
-        if (cursors.left) {
-            sprite.x--;
-        } else if (cursors.right) {
-            sprite.x++;
-        }
-        if (cursors.up) {
-            sprite.y--;
-        } else if (cursors.down) {
-            sprite.y++;
-        }
+        const speed = 0.2;
+
+        sprite.body.velocity.set(cursors.deltaX * speed, cursors.deltaY * speed);
     },
 });
 
