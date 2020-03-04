@@ -5,7 +5,7 @@ permalink: /about/
 ---
 ## Expériences Professionnelles
 
-### **Alternance Développeur Full-Stack** chez Hrafanglab
+### **Alternance Développeur Full-Stack** chez Harfanglab
 * *Septembre 2019 - Aout 2021 (en cours)*
 
 ### **Stage Développeur Web** chez Gardner Denver France  
