@@ -36,16 +36,20 @@ permalink: /about/
 
  **Langages**  
  C, C++,
- Python, Lua,
+ Rust, Python, Lua,
  Java, C#,
  XML, XSL,
  Android, Processing
- HTML, CSS, LESS, JavaScript, PHP,
+ HTML, CSS, SASS, LESS, JavaScript, PHP,
  Racket,
- MIPS, Shell
+ MIPS, Shell,
+ GLSL, HLSL
+
+ **API graphique 3D**
+ OpenGL, Vulkan
 
  **Bases de données**  
- MySQL, PostgreSQL, Oracle
+ MySQL, PostgreSQL, Oracle, Elasticsearch
 
  **Frameworks web**  
  CodeIgniter, Phalcon, Angular,
@@ -53,7 +57,7 @@ permalink: /about/
  Vue, Django
 
  **Moteurs de jeux**  
- Godot, Phaser, Love2D, SFML, Unity
+ Godot, Phaser, Love2D, SFML, Unity, Unreal
 
  **Serveur web & Runtime système**  
  Apache, Node
@@ -67,6 +71,9 @@ permalink: /about/
 * **Mastère Ingénierie de la 3D et des Jeux Vidéo**
 * École Supérieure de Génie Informatique
     * Réalité virtuelle et augmentée
+    * Machine Learning
+    * Vision par ordinateur
+    * Raytracing
 
 2018 - 2019  
 * **Licence 3 Informatique**
