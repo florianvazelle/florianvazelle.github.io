@@ -10,15 +10,104 @@
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
 
+<style>
+.box {
+    width: 125px; height: 100px;
+    position: relative;
+}
+.ribbon {
+    position: absolute;
+    right: -5px; top: -5px;
+    z-index: 1;
+    overflow: hidden;
+    width: 75px; height: 75px;
+    text-align: right;
+}
+.ribbon span {
+    font-size: 10px;
+    font-weight: bold;
+    color: #FFF;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 20px;
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+    width: 100px;
+    display: block;
+    background: #79A70A;
+    background: linear-gradient(#9BC90D 0%, #79A70A 100%);
+    box-shadow: 0 3px 10px -5px rgba(0, 0, 0, 1);
+    position: absolute;
+    top: 19px; right: -21px;
+}
+
+.ribbon span::before {
+    content: "";
+    position: absolute; left: 0px; top: 100%;
+    z-index: -1;
+    border-left: 3px solid #79A70A;
+    border-right: 3px solid transparent;
+    border-bottom: 3px solid transparent;
+    border-top: 3px solid #79A70A;
+}
+.ribbon span::after {
+    content: "";
+    position: absolute; right: 0px; top: 100%;
+    z-index: -1;
+    border-left: 3px solid transparent;
+    border-right: 3px solid #79A70A;
+    border-bottom: 3px solid transparent;
+    border-top: 3px solid #79A70A;
+}
+
+.ribbon.vulkan span {
+    background: #a41e22;
+    background: linear-gradient(#e91f26 0%, #a41e22 100%);
+}
+.ribbon.vulkan span::before {
+    border-left: 3px solid #a41e22;
+    border-top: 3px solid #a41e22;
+}
+.ribbon.vulkan span::after {
+    border-right: 3px solid #a41e22;
+    border-top: 3px solid #a41e22;
+}
+
+.ribbon.unity span {
+    background: #0a0a0a;
+    background: linear-gradient(#515151 0%, #0a0a0a 100%);
+}
+.ribbon.unity span::before {
+    border-left: 3px solid #0a0a0a;
+    border-top: 3px solid #0a0a0a;
+}
+.ribbon.unity span::after {
+    border-right: 3px solid #0a0a0a;
+    border-top: 3px solid #0a0a0a;
+}
+
+.ribbon.blender span {
+    background: #f4792b;
+    background: linear-gradient(#f4792b 0%, #f4792b 100%);
+}
+.ribbon.blender span::before {
+    border-left: 3px solid #f4792b;
+    border-top: 3px solid #f4792b;
+}
+.ribbon.blender span::after {
+    border-right: 3px solid #f4792b;
+    border-top: 3px solid #f4792b;
+}
+</style>
+
 <body>
 
-    <div >
+    <div>
         <table class="table">
-            <thead class="thead-dark ">
+            <thead class="thead-dark">
                 <tr>
                     <th>Cours</th>
                     <th>Deadline</th>
-                    <th>Techno</th>
                     <th>Objectif</th>
                     <th>Répartition</th>
                     <th>Syllabus</th>
@@ -26,10 +115,18 @@
             </thead>
             <tbody>
                 <tr>
-                    <td>Machine Learning<a href="https://github.com/florianvazelle/AnimeML"><i class="fab fa-github" aria-hidden="true"></i>
-                    </a></td>
+                    <td class="box">
+                        Machine Learning
+                        <div class="ribbon unity">
+                            <span>C++ Unity</span>
+                        </div>
+                        <div>
+                            <a href="https://github.com/florianvazelle/AnimeML">
+                                <i class="fab fa-github" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </td>
                     <td>16 novembre</td>
-                    <td>C++ - Unity</td>
                     <td>Modèle linéaire et PMC (Perceptron Multi Couches) appliqué aux cas de tests ainsi qu’à une portion du dataset en cours de constitution. Livrables :
                         <ul>
                             <li>Projet de test opérationnel et sources</li>
@@ -50,9 +147,18 @@
                     </a></td>
                 </tr>
                 <tr>
-                    <td>Math</td>
+                    <td class="box">
+                        Math
+                        <div class="ribbon unity">
+                            <span>Unity</span>
+                        </div>
+                        <div>
+                            <a href="https://github.com/florianvazelle/unity-voronoi">
+                                <i class="fab fa-github" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </td>
                     <td>8 décembre</td>
-                    <td>Unity</td>
                     <td></td>
                     <td>
                         <ul>
@@ -80,17 +186,25 @@
                     <td><a href="../resources/syllabus/Math.pdf" download><i class="fa fa-download" aria-hidden="true"></a></td>
                 </tr>
                 <tr>
-                    <td>OpenGL</td>
+                    <td class="box">
+                        OpenGL
+                        <div class="ribbon vulkan">
+                            <span>Vulkan</span>
+                        </div>
+                    </td>
                     <td></td>
-                    <td>Vulkan</td>
                     <td>Shadow Map ou Import objet 3D/Normal map</td>
                     <td></td>
                     <td></td>
                 </tr>
                 <tr>
-                    <td>PA</td>
+                    <td class="box">
+                        PA
+                        <div class="ribbon vulkan">
+                            <span>Vulkan</span>
+                        </div>
+                    </td>
                     <td></td>
-                    <td>Vulkan</td>
                     <td>Raytracing with RTX extensions</td>
                     <td>
                         <ul>
@@ -104,9 +218,13 @@
                     <td></td>
                 </tr>
                 <tr>
-                    <td>FYC</td>
+                    <td class="box">
+                        FYC
+                        <div class="ribbon vulkan">
+                            <span>Vulkan</span>
+                        </div>
+                    </td>
                     <td>26 janvier</td>
-                    <td>Vulkan</td>
                     <td>
                         <ul>
                             <li>30 pages écrites (+/-10%) , 40% autorisé sur illustrations, code etc…</li>
@@ -127,10 +245,14 @@
                     <td><a href="../resources/syllabus/fyc.pdf" download><i class="fa fa-download" aria-hidden="true"></a></td>
                 </tr>
                 <tr>
-                    <td>Siggraph</td>
+                    <td class="box">
+                        Siggraph
+                        <div class="ribbon blender">
+                            <span>Blender ?</span>
+                        </div>
+                    </td>
                     <td></td>
-                    <td>Blender - Unity ?</td>
-                    <td>realistic procedural food cooking</td>
+                    <td>Realistic procedural food cooking</td>
                     <td>
                         <ul>
                             <li>Antoine :
