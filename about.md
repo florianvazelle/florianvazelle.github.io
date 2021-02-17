@@ -3,6 +3,7 @@ layout: about
 title: About
 permalink: /about/
 ---
+
 ## Expériences Professionnelles
 
 ### **Alternance Développeur Full-Stack** chez Harfanglab
@@ -45,7 +46,7 @@ permalink: /about/
  MIPS, Shell,
  GLSL, HLSL
 
- **API graphique 3D**
+ **API graphique 3D**  
  OpenGL, Vulkan
 
  **Bases de données**  
@@ -74,6 +75,7 @@ permalink: /about/
     * Machine Learning
     * Vision par ordinateur
     * Raytracing
+    * Mathématique pour l'infographie
 
 2018 - 2019  
 * **Licence 3 Informatique**

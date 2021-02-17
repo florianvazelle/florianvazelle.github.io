@@ -12,3 +12,6 @@ email: florian.vazelle@vivaldi.net
 github_username: florianvazelle
 
 exclude: ['package.json', 'src' , 'node_modules']
+
+plugins:
+  - jemoji
