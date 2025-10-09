@@ -1,0 +1,49 @@
+baseURL = 'https://me.phlowrient.ovh/'
+languageCode = 'en-us'
+title = "Florian Vazelle"
+theme = "blowfish"
+
+[params]
+colorScheme = "avocado"
+defaultAppearance = "dark"
+
+[params.author]
+name = "Florian Vazelle"
+headline = "Backend developer and occasional gamedev"
+links = [
+  { mastodon = "https://mastodon.gamedev.place/@phlowrient" },
+  { linkedin = "https://linkedin.com/in/florianvazelle" },
+  { github = "https://github.com/florianvazelle" },
+  { itch-io = "https://mechanical-flower.itch.io/" },
+]
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
+
+[languages]
+   [languages.fr]
+      languageName = "Français"
+      languageCode = "fr-FR"
+      contentDir   = "content/fr"
+      weight       = 1
+      [languages.fr.params]
+         displayName = "Français"
+      [languages.fr.menus]
+         [[languages.fr.menus.main]]
+            name    = "À propos"
+            pageRef = "about"
+            weight  = 1
+   
+   [languages.en]
+      languageName = "English"
+      languageCode = "en-us"
+      contentDir   = "content/en"
+      weight       = 1
+      [languages.en.params]
+         displayName = "English"
+      [languages.en.menus]
+         [[languages.en.menus.main]]
+            name    = "About"
+            pageRef = "about"
+            weight  = 1
