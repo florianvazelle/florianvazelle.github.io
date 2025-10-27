@@ -9,7 +9,7 @@ C'est la première fois que je réalise tous les modèles 3D, et que je passe au
 
 <div align="center">
     <img class="my-0 rounded-md medium-zoom-image" loading="lazy" src="/images/nuisible_banner.png" alt="Nuisible banner">
-    🔗 <a href="https://mechanical-flower.itch.io/nuisible">View on itch.io</a>
+    🔗 <a href="https://mechanical-flower.itch.io/nuisible">Voir sur itch.io</a>
 </div>
 
 Dans **Nuisible**, vous incarnez un animal dans une ferme où poulets, vaches et cochons sont en conflit. Votre mission consiste à trouver un moyen de vous échapper de la ferme, et c'est à vous de choisir d'aider les animaux en difficulté.
@@ -29,3 +29,4 @@ Dans **Nuisible**, vous incarnez un animal dans une ferme où poulets, vaches et
 | [Melon Crusade](https://mechanical-flower.itch.io/meloncrusade)             | 2024  | HL Game Jam 1          | Godot  |
 | [Graveyard Invaders](https://mechanical-flower.itch.io/graveyard-invaders)  | 2024  | HL Game Jam 2          | Godot  |
 | [Nuisible](https://mechanical-flower.itch.io/nuisible)                      | 2025  |                        | Godot  |
+| [SERPENT//SYNC](https://mechanical-flower.itch.io/serpent-sync)             | 2025 | Mini Jam 16            | Godot  |

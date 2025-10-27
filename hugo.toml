@@ -16,6 +16,8 @@ links = [
   { github = "https://github.com/florianvazelle" },
   { itch-io = "https://mechanical-flower.itch.io/" },
   { discord = "https://discordapp.com/users/305134368639156226" },
+#   { soundcloud = "https://soundcloud.com/itsbeanieboi" },
+#   { stack-overflow = "https://stackoverflow.com/users/9741124/florianvazelle" },
 ]
 
 [caches]
