@@ -29,4 +29,4 @@ Dans **Nuisible**, vous incarnez un animal dans une ferme où poulets, vaches et
 | [Melon Crusade](https://mechanical-flower.itch.io/meloncrusade)             | 2024  | HL Game Jam 1          | Godot  |
 | [Graveyard Invaders](https://mechanical-flower.itch.io/graveyard-invaders)  | 2024  | HL Game Jam 2          | Godot  |
 | [Nuisible](https://mechanical-flower.itch.io/nuisible)                      | 2025  |                        | Godot  |
-| [SERPENT//SYNC](https://mechanical-flower.itch.io/serpent-sync)             | 2025 | Mini Jam 16            | Godot  |
+| [SERPENT//SYNC](https://mechanical-flower.itch.io/serpent-sync)             | 2025  | Mini Jam 196           | Godot  |
