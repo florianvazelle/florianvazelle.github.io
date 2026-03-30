@@ -27,7 +27,7 @@ jobs:
       - uses: cachix/install-nix-action@v31
       - name: Setup Pages
         id: pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Configure Git
         run: |
           git config core.quotepath false
