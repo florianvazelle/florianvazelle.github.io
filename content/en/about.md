@@ -11,7 +11,7 @@ Developer passionate about **3D graphics**, **game development**, and **creative
 # 💼 Professional Experience
 
 ## **HarfangLab** — *Co-Lead Backend*  
-📅 *2021 – 2026*  
+📅 *2026 – in progress*  
 
 ## **HarfangLab** — *Backend Engineer*  
 📅 *2021 – 2026*  
