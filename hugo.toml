@@ -1,5 +1,5 @@
 baseURL = 'https://me.phlowrient.ovh/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = "Florian Vazelle"
 theme = "blowfish"
 
@@ -26,8 +26,8 @@ links = [
 
 [languages]
    [languages.fr]
-      languageName = "Français"
-      languageCode = "fr-FR"
+      label = "Français"
+      locale = "fr-FR"
       contentDir   = "content/fr"
       weight       = 1
       [languages.fr.params]
@@ -43,8 +43,8 @@ links = [
             weight  = 2
    
    [languages.en]
-      languageName = "English"
-      languageCode = "en-us"
+      label = "English"
+      locale = "en-us"
       contentDir   = "content/en"
       weight       = 1
       [languages.en.params]

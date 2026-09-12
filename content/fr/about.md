@@ -10,8 +10,11 @@ Développeur passionné par la **3D**, le **jeu vidéo** et la **programmation g
 
 # 💼 Expériences professionnelles
 
+## **HarfangLab** — *Co-Lead Backend*  
+📅 *2026 – en cours*  
+
 ## **HarfangLab** — *Ingénieur Backend*  
-📅 *2021 – en cours*  
+📅 *2021 – 2026*  
 
 ## **HarfangLab** — *Alternance Développeur Full-Stack*  
 📅 *2019 – 2021*  
