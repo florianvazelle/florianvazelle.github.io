@@ -1,4 +1,4 @@
-baseURL = 'https://me.phlowrient.ovh/'
+baseURL = 'https://phlowrient.ovh/'
 locale = 'en-us'
 title = "Florian Vazelle"
 theme = "blowfish"
